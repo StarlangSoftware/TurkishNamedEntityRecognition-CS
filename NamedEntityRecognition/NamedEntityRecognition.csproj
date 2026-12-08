@@ -3,11 +3,14 @@
     <PropertyGroup>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageId>NlpToolkit-NamedEntityRecognition</PackageId>
-        <PackageVersion>1.0.7</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <PackageVersion>1.0.8</PackageVersion>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
       <None Remove="gazetteer-location.txt" />
       <EmbeddedResource Include="gazetteer-location.txt" />
       <None Remove="gazetteer-organization.txt" />
@@ -17,7 +20,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="NlpToolkit-Corpus" Version="1.0.17" />
+      <PackageReference Include="NlpToolkit-Corpus" Version="1.0.18" />
     </ItemGroup>
 
 </Project>
